@@ -4,10 +4,13 @@
    PTB-XL, a large publicly available electrocardiography dataset 1.0.3. https://doi.org/10.13026/kfzx-aw45
    Wagner P, Strodthoff N, Bousseljot R-D, et al. Scientific Data 7, 154 (2020). https://doi.org/10.1038/s41597-020-0495-6
    Creative Commons Attribution 4.0 International. https://creativecommons.org/licenses/by/4.0/
-   고친 것: 정상 심전도 400개에서 기준선을 바로잡고 대표 박동 하나씩을 만들었다. 여섯 사람의 대표 박동과 400명의 계산값만 담았다.
-2. 견준 연구(수치만 인용)
+   고친 것: 정상 400개와 왼다리갈래차단 120개에서 기준선을 바로잡고 대표 박동 하나씩을 만들었다. 여덟 사람의 대표 박동과 520명의 계산값만 담았다.
+2. 기준선 흔들림 (data.js의 DRIFT. 계산값만 담았다)
+   MIT-BIH Noise Stress Test Database 1.0.0. https://doi.org/10.13026/C2HS3T
+   Moody GB, Muldrow WE, Mark RG. Computers in Cardiology 11:381-384 (1984). Open Data Commons Attribution License v1.0
+3. 견준 연구(수치만 인용)
    High-Bandpass Filters in Electrocardiography: Source of Error in the Interpretation of the ST Segment (2012). https://doi.org/10.5402/2012/706217
-3. 화면 글꼴 (SIL Open Font License 1.1)
+4. 화면 글꼴 (SIL Open Font License 1.1)
    fonts/Body-*.woff2: IBM Corp.의 한글 글꼴에서 쓰는 글자만 남기고 이름을 바꾼 것
    Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
 
